@@ -1,0 +1,684 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Default">
+      <UniqueIdentifier>{3bbdb8bc-e149-4e01-be0e-ef51985d68b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game">
+      <UniqueIdentifier>{09115d8d-6767-43a4-9f18-53881025cb3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\01. Engine">
+      <UniqueIdentifier>{61796f8f-4124-4ad3-9f8b-e4d2bb000aed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager">
+      <UniqueIdentifier>{7563a090-da9d-4c03-8f78-079a4279556c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\01. KeyMgr">
+      <UniqueIdentifier>{a1ab54ab-0e41-4c85-a9b4-d66209e5a31d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\02. TimeMgr">
+      <UniqueIdentifier>{d2d64f12-e971-4f70-845f-183744656ec7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\Entity">
+      <UniqueIdentifier>{5d838a1e-c044-4280-8840-aa80f9a61726}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\03. LevelMgr">
+      <UniqueIdentifier>{2091a244-63aa-4b6a-9b69-d935d3adb038}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\03. Level">
+      <UniqueIdentifier>{c6290adb-d227-4a32-b1c6-ca09a03e0b74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\03. Level\01. Start">
+      <UniqueIdentifier>{a3a35145-1f9e-4755-8938-179cc0c999c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\03. Level\02. Stage_01">
+      <UniqueIdentifier>{1b6bafb3-bd1b-4cfa-b2c7-ca73f5865b35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\05. Component">
+      <UniqueIdentifier>{859d6395-f104-4ad1-8089-605c2828b81a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\05. Component\Collider">
+      <UniqueIdentifier>{908afd88-ed82-448c-b964-4b030d56ce46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\05. Component\Animator">
+      <UniqueIdentifier>{c465d177-bd93-41c4-b89a-41a81a79c325}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\04. CollisionMgr">
+      <UniqueIdentifier>{9b873601-fa38-488d-ac2b-611adc0f13e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\05. EventMgr">
+      <UniqueIdentifier>{de8e6899-1e8f-4d30-b8ac-d52c58e151f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\0. Header">
+      <UniqueIdentifier>{66e8625e-b844-4bfe-936d-7058f83b25da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\07. ResMgr">
+      <UniqueIdentifier>{6fd9fd5d-b7c8-439f-a002-acb8697770d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\06. PathMgr">
+      <UniqueIdentifier>{c8282084-51f8-4d02-8901-23eba97e9b18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\06. Resource">
+      <UniqueIdentifier>{df23569f-d227-44fb-8083-c64661e19d0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\06. Resource\Texture">
+      <UniqueIdentifier>{a6236d4c-29f3-4013-b493-02a044646f4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\06. Resource\Sound">
+      <UniqueIdentifier>{fa1e0299-3c85-453d-ade1-579fc4e8e5ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\08. Camera">
+      <UniqueIdentifier>{7d20458e-b53b-41f3-b2ae-a30eddf123c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\05. Component\Animator\Animation">
+      <UniqueIdentifier>{d3d52c3e-e702-4322-b5a9-f37132e83695}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\05. Component\Rigidbody">
+      <UniqueIdentifier>{ba5756ae-00aa-4848-a79a-6a1e9cfc656f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\03. Level\03. Editor">
+      <UniqueIdentifier>{b60ff9ab-356c-4adf-9b0c-59a27b521d1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\09. UIMgr">
+      <UniqueIdentifier>{fbb5dc87-6fdf-404f-b625-645219ddf88c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\05. Component\AI">
+      <UniqueIdentifier>{d1a6149c-5a41-4280-b3cb-8e5edc9946e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\07. MonsterState">
+      <UniqueIdentifier>{f131205c-5ab4-4466-b52d-ad49e5b9ec95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\07. MonsterState\IdleState">
+      <UniqueIdentifier>{f59acab4-7aff-46e9-8648-ba2a3becb5d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\07. MonsterState\TraceState">
+      <UniqueIdentifier>{e16f7d0c-1d92-4ab7-af86-28f6bd92896e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\07. MonsterState\AttackState">
+      <UniqueIdentifier>{39c7ad2e-27af-4a03-b758-a9f7360193a6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\07. MonsterState\DeadState">
+      <UniqueIdentifier>{32270716-dea0-41a4-9f86-18053486b5b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\10. SoundMgr">
+      <UniqueIdentifier>{6e4c783c-ad23-44ce-ad55-555b31a2e968}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object">
+      <UniqueIdentifier>{c5fc2b90-91ce-47db-8fda-b808f0688a24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Player">
+      <UniqueIdentifier>{7ea58a2f-3c19-4704-a214-782921dc5837}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Missile">
+      <UniqueIdentifier>{d619b47e-2a83-42a5-a91a-7227436e7373}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Monster">
+      <UniqueIdentifier>{d1f3a9aa-ff52-4be6-bd72-506be871587d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Force">
+      <UniqueIdentifier>{3966b397-ae2b-4b75-9cc3-ecbddde9c293}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Platform">
+      <UniqueIdentifier>{13af87df-9874-46ed-bd6f-9b7033288fa1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Tile">
+      <UniqueIdentifier>{220a169b-61b5-4d33-a027-91b7db7cf2ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\UI">
+      <UniqueIdentifier>{5582ea04-a89f-459f-abef-c64b24603425}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\UI\ButtonUI">
+      <UniqueIdentifier>{327ee8e9-ec6e-40da-b70c-5bd085f20f7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\UI\PanelUI">
+      <UniqueIdentifier>{c474083b-2042-498a-ba43-e7cff9ecc3c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Mouse">
+      <UniqueIdentifier>{305f409e-097c-4eef-9c26-8a3a664b4523}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Item">
+      <UniqueIdentifier>{1b09bc36-6b68-4f54-a9b0-db6c7d7a5aac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Character">
+      <UniqueIdentifier>{6eec5ff9-7927-44da-b130-2bcdbe76b3c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\FrontTile">
+      <UniqueIdentifier>{5f91ea11-34b8-45bc-90bb-8fe5715caf0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Probe">
+      <UniqueIdentifier>{2bb8d666-feec-4d73-b54b-173388384848}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\NPC">
+      <UniqueIdentifier>{ecacf81b-cd60-4794-8fd3-51f1b7809669}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\HUD">
+      <UniqueIdentifier>{3b2065cb-6726-4ad0-9a4d-25d93e4aef90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Text">
+      <UniqueIdentifier>{214d7e11-af29-4470-86d5-ab66727adca1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon">
+      <UniqueIdentifier>{bd4fa23e-d2c4-43b3-869a-e2c9ede780f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\HUD\01. Inventory">
+      <UniqueIdentifier>{ff3a24fc-f8e0-42e9-9ded-6f4b9aaeb4ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\HUD\02. BagList">
+      <UniqueIdentifier>{f8009851-28de-41c8-b656-83d453d44c49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\HUD\03. Store">
+      <UniqueIdentifier>{1d9e3999-c4dc-4341-8f69-0aba9a8767dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Item\01. Potion">
+      <UniqueIdentifier>{2bd29f0d-ebd5-4510-8cc6-fab7734e7178}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Item\02. MonsterBall">
+      <UniqueIdentifier>{6c78839b-a759-488b-a142-93ef4bc86b29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\BackGround">
+      <UniqueIdentifier>{06a76be5-053a-414d-a502-bcea4097b071}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\01. Wingull">
+      <UniqueIdentifier>{b9c176e9-0f51-4169-afa7-954da68397d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\02. Treecko">
+      <UniqueIdentifier>{c15e464f-d85d-4975-967a-548596c415c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\HUD\04. Battle_Main">
+      <UniqueIdentifier>{22dcce50-8d0e-4737-ab1d-79db83ef2eb7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\04. Illumise">
+      <UniqueIdentifier>{47934b77-04df-4caa-8a6a-8d175507bbbc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\03. Slaking">
+      <UniqueIdentifier>{c7687e8a-cf07-4b45-bf38-9d8d27a2dd24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\05. Minun">
+      <UniqueIdentifier>{88337c30-bde6-4080-a617-45d63172e0ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\06. Corphish">
+      <UniqueIdentifier>{ceed48ec-ee63-41fe-b175-c71331e80a36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\02. Manager\11. Skill">
+      <UniqueIdentifier>{d4514d2e-e6a2-421f-8649-b2cb0b7c13a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\HUD\05. Skill_Select">
+      <UniqueIdentifier>{93d7d065-2f0a-4308-815d-ca14de4e1c97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\07. Camerupt">
+      <UniqueIdentifier>{8ddf8e5e-addf-48cc-a5d5-8f088ba36112}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\08. Zangoose">
+      <UniqueIdentifier>{7fc0ae60-3193-4fef-b337-16722b8a7e00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Pokemon\09. Wailord">
+      <UniqueIdentifier>{fad27807-8972-4a8c-9958-3c83cb83e99c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\03. Level\04.Intro">
+      <UniqueIdentifier>{9962f799-2b5e-44c5-8ac1-dd429d871415}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\04. Object\Item\03. SuperBall">
+      <UniqueIdentifier>{d532b32c-b744-4a9e-a595-e634abd3525f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Client.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="CEngine.h">
+      <Filter>Game\01. Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="CTimeMgr.h">
+      <Filter>Game\02. Manager\02. TimeMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CKeyMgr.h">
+      <Filter>Game\02. Manager\01. KeyMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CEntity.h">
+      <Filter>Game\Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="CObj.h">
+      <Filter>Game\04. Object</Filter>
+    </ClInclude>
+    <ClInclude Include="CLevel.h">
+      <Filter>Game\03. Level</Filter>
+    </ClInclude>
+    <ClInclude Include="CLevelMgr.h">
+      <Filter>Game\02. Manager\03. LevelMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CStartLevel.h">
+      <Filter>Game\03. Level\01. Start</Filter>
+    </ClInclude>
+    <ClInclude Include="CStage01Level.h">
+      <Filter>Game\03. Level\02. Stage_01</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayer.h">
+      <Filter>Game\04. Object\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CMissile.h">
+      <Filter>Game\04. Object\Missile</Filter>
+    </ClInclude>
+    <ClInclude Include="CComponent.h">
+      <Filter>Game\05. Component</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollider.h">
+      <Filter>Game\05. Component\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="CAnimator.h">
+      <Filter>Game\05. Component\Animator</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonster.h">
+      <Filter>Game\04. Object\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollisionMgr.h">
+      <Filter>Game\02. Manager\04. CollisionMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CEventMgr.h">
+      <Filter>Game\02. Manager\05. EventMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="def.h">
+      <Filter>Game\0. Header</Filter>
+    </ClInclude>
+    <ClInclude Include="struct.h">
+      <Filter>Game\0. Header</Filter>
+    </ClInclude>
+    <ClInclude Include="func.h">
+      <Filter>Game\0. Header</Filter>
+    </ClInclude>
+    <ClInclude Include="CPathMgr.h">
+      <Filter>Game\02. Manager\06. PathMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CResMgr.h">
+      <Filter>Game\02. Manager\07. ResMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CRes.h">
+      <Filter>Game\06. Resource</Filter>
+    </ClInclude>
+    <ClInclude Include="CTexture.h">
+      <Filter>Game\06. Resource\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="CCamera.h">
+      <Filter>Game\02. Manager\08. Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="CAnimation.h">
+      <Filter>Game\05. Component\Animator\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="CRigidbody.h">
+      <Filter>Game\05. Component\Rigidbody</Filter>
+    </ClInclude>
+    <ClInclude Include="CForce.h">
+      <Filter>Game\04. Object\Force</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlatform.h">
+      <Filter>Game\04. Object\Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="CEditorLevel.h">
+      <Filter>Game\03. Level\03. Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="CTile.h">
+      <Filter>Game\04. Object\Tile</Filter>
+    </ClInclude>
+    <ClInclude Include="CUI.h">
+      <Filter>Game\04. Object\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="CUIMgr.h">
+      <Filter>Game\02. Manager\09. UIMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CButton.h">
+      <Filter>Game\04. Object\UI\ButtonUI</Filter>
+    </ClInclude>
+    <ClInclude Include="CPanelUI.h">
+      <Filter>Game\04. Object\UI\PanelUI</Filter>
+    </ClInclude>
+    <ClInclude Include="CAI_.h">
+      <Filter>Game\05. Component\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="CState.h">
+      <Filter>Game\07. MonsterState</Filter>
+    </ClInclude>
+    <ClInclude Include="CIdleState.h">
+      <Filter>Game\07. MonsterState\IdleState</Filter>
+    </ClInclude>
+    <ClInclude Include="CTraceState.h">
+      <Filter>Game\07. MonsterState\TraceState</Filter>
+    </ClInclude>
+    <ClInclude Include="CSound.h">
+      <Filter>Game\06. Resource\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="CSoundMgr.h">
+      <Filter>Game\02. Manager\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CMouse.h">
+      <Filter>Game\04. Object\Mouse</Filter>
+    </ClInclude>
+    <ClInclude Include="CItem.h">
+      <Filter>Game\04. Object\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="CCharacter.h">
+      <Filter>Game\04. Object\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="CFrontTile.h">
+      <Filter>Game\04. Object\FrontTile</Filter>
+    </ClInclude>
+    <ClInclude Include="CProbe.h">
+      <Filter>Game\04. Object\Probe</Filter>
+    </ClInclude>
+    <ClInclude Include="CNPC.h">
+      <Filter>Game\04. Object\NPC</Filter>
+    </ClInclude>
+    <ClInclude Include="CHUD.h">
+      <Filter>Game\04. Object\HUD</Filter>
+    </ClInclude>
+    <ClInclude Include="CText.h">
+      <Filter>Game\04. Object\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="CPokemon.h">
+      <Filter>Game\04. Object\Pokemon</Filter>
+    </ClInclude>
+    <ClInclude Include="CInventory.h">
+      <Filter>Game\04. Object\HUD\01. Inventory</Filter>
+    </ClInclude>
+    <ClInclude Include="CBagList.h">
+      <Filter>Game\04. Object\HUD\02. BagList</Filter>
+    </ClInclude>
+    <ClInclude Include="CStore.h">
+      <Filter>Game\04. Object\HUD\03. Store</Filter>
+    </ClInclude>
+    <ClInclude Include="CPotion.h">
+      <Filter>Game\04. Object\Item\01. Potion</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonsterBall.h">
+      <Filter>Game\04. Object\Item\02. MonsterBall</Filter>
+    </ClInclude>
+    <ClInclude Include="CBackGround.h">
+      <Filter>Game\04. Object\BackGround</Filter>
+    </ClInclude>
+    <ClInclude Include="CWingull.h">
+      <Filter>Game\04. Object\Pokemon\01. Wingull</Filter>
+    </ClInclude>
+    <ClInclude Include="CTreecko.h">
+      <Filter>Game\04. Object\Pokemon\02. Treecko</Filter>
+    </ClInclude>
+    <ClInclude Include="CBattle_Main.h">
+      <Filter>Game\04. Object\HUD\04. Battle_Main</Filter>
+    </ClInclude>
+    <ClInclude Include="CSlaking.h">
+      <Filter>Game\04. Object\Pokemon\03. Slaking</Filter>
+    </ClInclude>
+    <ClInclude Include="CIllumise.h">
+      <Filter>Game\04. Object\Pokemon\04. Illumise</Filter>
+    </ClInclude>
+    <ClInclude Include="CMinun.h">
+      <Filter>Game\04. Object\Pokemon\05. Minun</Filter>
+    </ClInclude>
+    <ClInclude Include="CCorphish.h">
+      <Filter>Game\04. Object\Pokemon\06. Corphish</Filter>
+    </ClInclude>
+    <ClInclude Include="CSkills.h">
+      <Filter>Game\02. Manager\11. Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="CSkill_Select.h">
+      <Filter>Game\04. Object\HUD\05. Skill_Select</Filter>
+    </ClInclude>
+    <ClInclude Include="CCamerupt.h">
+      <Filter>Game\04. Object\Pokemon\07. Camerupt</Filter>
+    </ClInclude>
+    <ClInclude Include="CZangoose.h">
+      <Filter>Game\04. Object\Pokemon\08. Zangoose</Filter>
+    </ClInclude>
+    <ClInclude Include="CWailord.h">
+      <Filter>Game\04. Object\Pokemon\09. Wailord</Filter>
+    </ClInclude>
+    <ClInclude Include="CIntro.h">
+      <Filter>Game\03. Level\04.Intro</Filter>
+    </ClInclude>
+    <ClInclude Include="CSuperBall.h">
+      <Filter>Game\04. Object\Item\03. SuperBall</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="Client.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>Default</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="CEngine.cpp">
+      <Filter>Game\01. Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="CTimeMgr.cpp">
+      <Filter>Game\02. Manager\02. TimeMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CKeyMgr.cpp">
+      <Filter>Game\02. Manager\01. KeyMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CEntity.cpp">
+      <Filter>Game\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="CObj.cpp">
+      <Filter>Game\04. Object</Filter>
+    </ClCompile>
+    <ClCompile Include="CLevel.cpp">
+      <Filter>Game\03. Level</Filter>
+    </ClCompile>
+    <ClCompile Include="CLevelMgr.cpp">
+      <Filter>Game\02. Manager\03. LevelMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CStartLevel.cpp">
+      <Filter>Game\03. Level\01. Start</Filter>
+    </ClCompile>
+    <ClCompile Include="CStage01Level.cpp">
+      <Filter>Game\03. Level\02. Stage_01</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayer.cpp">
+      <Filter>Game\04. Object\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CMissile.cpp">
+      <Filter>Game\04. Object\Missile</Filter>
+    </ClCompile>
+    <ClCompile Include="CComponent.cpp">
+      <Filter>Game\05. Component</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollider.cpp">
+      <Filter>Game\05. Component\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="CAnimator.cpp">
+      <Filter>Game\05. Component\Animator</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonster.cpp">
+      <Filter>Game\04. Object\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollisionMgr.cpp">
+      <Filter>Game\02. Manager\04. CollisionMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CEventMgr.cpp">
+      <Filter>Game\02. Manager\05. EventMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="func.cpp">
+      <Filter>Game\0. Header</Filter>
+    </ClCompile>
+    <ClCompile Include="CPathMgr.cpp">
+      <Filter>Game\02. Manager\06. PathMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CResMgr.cpp">
+      <Filter>Game\02. Manager\07. ResMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CRes.cpp">
+      <Filter>Game\06. Resource</Filter>
+    </ClCompile>
+    <ClCompile Include="CTexture.cpp">
+      <Filter>Game\06. Resource\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="CCamera.cpp">
+      <Filter>Game\02. Manager\08. Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="CAnimation.cpp">
+      <Filter>Game\05. Component\Animator\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="CRigidbody.cpp">
+      <Filter>Game\05. Component\Rigidbody</Filter>
+    </ClCompile>
+    <ClCompile Include="CForce.cpp">
+      <Filter>Game\04. Object\Force</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlatform.cpp">
+      <Filter>Game\04. Object\Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="CEditorLevel.cpp">
+      <Filter>Game\03. Level\03. Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="CTile.cpp">
+      <Filter>Game\04. Object\Tile</Filter>
+    </ClCompile>
+    <ClCompile Include="CUI.cpp">
+      <Filter>Game\04. Object\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="CUIMgr.cpp">
+      <Filter>Game\02. Manager\09. UIMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CButton.cpp">
+      <Filter>Game\04. Object\UI\ButtonUI</Filter>
+    </ClCompile>
+    <ClCompile Include="CEditorLevel_init.cpp">
+      <Filter>Game\03. Level\03. Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="CPanelUI.cpp">
+      <Filter>Game\04. Object\UI\PanelUI</Filter>
+    </ClCompile>
+    <ClCompile Include="CAI_.cpp">
+      <Filter>Game\05. Component\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="CState.cpp">
+      <Filter>Game\07. MonsterState</Filter>
+    </ClCompile>
+    <ClCompile Include="CIdleState.cpp">
+      <Filter>Game\07. MonsterState\IdleState</Filter>
+    </ClCompile>
+    <ClCompile Include="CTraceState.cpp">
+      <Filter>Game\07. MonsterState\TraceState</Filter>
+    </ClCompile>
+    <ClCompile Include="CSound.cpp">
+      <Filter>Game\06. Resource\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="CSoundMgr.cpp">
+      <Filter>Game\02. Manager\10. SoundMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CMouse.cpp">
+      <Filter>Game\04. Object\Mouse</Filter>
+    </ClCompile>
+    <ClCompile Include="CItem.cpp">
+      <Filter>Game\04. Object\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="CCharacter.cpp">
+      <Filter>Game\04. Object\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="CFrontTile.cpp">
+      <Filter>Game\04. Object\FrontTile</Filter>
+    </ClCompile>
+    <ClCompile Include="CProbe.cpp">
+      <Filter>Game\04. Object\Probe</Filter>
+    </ClCompile>
+    <ClCompile Include="CNPC.cpp">
+      <Filter>Game\04. Object\NPC</Filter>
+    </ClCompile>
+    <ClCompile Include="CHUD.cpp">
+      <Filter>Game\04. Object\HUD</Filter>
+    </ClCompile>
+    <ClCompile Include="CText.cpp">
+      <Filter>Game\04. Object\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="CPokemon.cpp">
+      <Filter>Game\04. Object\Pokemon</Filter>
+    </ClCompile>
+    <ClCompile Include="CInventory.cpp">
+      <Filter>Game\04. Object\HUD\01. Inventory</Filter>
+    </ClCompile>
+    <ClCompile Include="CBagList.cpp">
+      <Filter>Game\04. Object\HUD\02. BagList</Filter>
+    </ClCompile>
+    <ClCompile Include="CStore.cpp">
+      <Filter>Game\04. Object\HUD\03. Store</Filter>
+    </ClCompile>
+    <ClCompile Include="CPotion.cpp">
+      <Filter>Game\04. Object\Item\01. Potion</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonsterBall.cpp">
+      <Filter>Game\04. Object\Item\02. MonsterBall</Filter>
+    </ClCompile>
+    <ClCompile Include="CBattletick.cpp">
+      <Filter>Game\03. Level\01. Start</Filter>
+    </ClCompile>
+    <ClCompile Include="CBackGround.cpp">
+      <Filter>Game\04. Object\BackGround</Filter>
+    </ClCompile>
+    <ClCompile Include="CWingull.cpp">
+      <Filter>Game\04. Object\Pokemon\01. Wingull</Filter>
+    </ClCompile>
+    <ClCompile Include="CTreecko.cpp">
+      <Filter>Game\04. Object\Pokemon\02. Treecko</Filter>
+    </ClCompile>
+    <ClCompile Include="CBattle_Main.cpp">
+      <Filter>Game\04. Object\HUD\04. Battle_Main</Filter>
+    </ClCompile>
+    <ClCompile Include="CSlaking.cpp">
+      <Filter>Game\04. Object\Pokemon\03. Slaking</Filter>
+    </ClCompile>
+    <ClCompile Include="CIllumise.cpp">
+      <Filter>Game\04. Object\Pokemon\04. Illumise</Filter>
+    </ClCompile>
+    <ClCompile Include="CMinun.cpp">
+      <Filter>Game\04. Object\Pokemon\05. Minun</Filter>
+    </ClCompile>
+    <ClCompile Include="CCorphish.cpp">
+      <Filter>Game\04. Object\Pokemon\06. Corphish</Filter>
+    </ClCompile>
+    <ClCompile Include="CSkills.cpp">
+      <Filter>Game\02. Manager\11. Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="CSkill_Select.cpp">
+      <Filter>Game\04. Object\HUD\05. Skill_Select</Filter>
+    </ClCompile>
+    <ClCompile Include="CCamerupt.cpp">
+      <Filter>Game\04. Object\Pokemon\07. Camerupt</Filter>
+    </ClCompile>
+    <ClCompile Include="CZangoose.cpp">
+      <Filter>Game\04. Object\Pokemon\08. Zangoose</Filter>
+    </ClCompile>
+    <ClCompile Include="CWailord.cpp">
+      <Filter>Game\04. Object\Pokemon\09. Wailord</Filter>
+    </ClCompile>
+    <ClCompile Include="CIntro.cpp">
+      <Filter>Game\03. Level\04.Intro</Filter>
+    </ClCompile>
+    <ClCompile Include="CSuperBall.cpp">
+      <Filter>Game\04. Object\Item\03. SuperBall</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

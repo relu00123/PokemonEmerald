@@ -1,0 +1,59 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build Results
+Debug/
+Release/
+x64/
+x86/
+
+# Intermediate Files
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.tlog
+*.log
+
+# Executables
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Visual Studio Generated
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cache
+
+# CMake (혹시 사용했다면)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+
+*.pdb
+*.ilk
+*.obj
+*.pch
+Debug/
+Release/
+x64/
+x86/
+
+OutputFile/bin/content/texture/INTERIOR.bmp
